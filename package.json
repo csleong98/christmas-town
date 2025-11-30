@@ -1,0 +1,27 @@
+{
+  "name": "christmas-town-adventure",
+  "version": "1.0.0",
+  "description": "A web-based 2D RPG adventure game set in Christmas Town, inspired by Google I/O Adventure",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "game",
+    "rpg",
+    "christmas",
+    "pixijs",
+    "adventure"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pixi.js": "^7.4.0",
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {
+    "vite": "^5.0.12"
+  }
+}
